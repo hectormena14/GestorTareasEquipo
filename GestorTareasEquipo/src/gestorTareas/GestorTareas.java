@@ -19,15 +19,18 @@ public class GestorTareas {
 	    return false;
 	}
 
-	public static void main(String[] args) {
-		System.out.println("Gestor de tareas - versión A y B");
-		agregarTarea("Preparar la memoria");
-		agregarTarea("Revisar la pull request");
-		agregarTarea("Entregar en Moodle");
-		listarTareas();
-		buscarTareas("moodle");
+	public static int calcularTotal() {
+        return tareas.size();
+    }
 
-	}
+	public static void main(String[] args) {
+        System.out.println("Gestor de tareas - equipo A y B");
+        agregarTarea("Preparar la memoria");
+        agregarTarea("Revisar el código");
+        listarTareas();
+        System.out.println("Total de tareas: " + calcularTotal());
+    }
+
 
 	public static void listarTareas() {
 	    if (tareas.isEmpty()) {
