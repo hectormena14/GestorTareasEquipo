@@ -23,3 +23,5 @@ Gestor de tareas en Java desarrollado de forma colaborativa con GitHub y Eclipse
  
 Nota: la práctica se ha realizado de forma individual simulando los roles Alumno A y
 Alumno B; el rol está indicado en el mensaje de cada commit.
+
+Prácticas de Git avanzado
