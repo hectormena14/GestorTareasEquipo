@@ -21,7 +21,7 @@ public class GestorTareas {
 	}
 
 	public static int calcularTotal() {
-		return tareas.size();
+		return tareas.size() + 1;
 	}
 
 	public static int contarTareasConTexto(String texto) {
