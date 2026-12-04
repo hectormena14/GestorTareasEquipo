@@ -43,7 +43,7 @@ public class GestorTareas {
 	        return;
 	    }
 	    for (int i = 0; i < tareas.size(); i++) {
-            System.out.println(i + ". " + tareas.get(i));
+	    	System.out.println((i + 1) + ". " + tareas.get(i));
 	    }
 	}
 
