@@ -55,6 +55,7 @@ public class GestorTareas {
 		System.out.println("Con memoria: " + contarTareasConTexto("memoria"));
 	}
 
+	// Muestra todas las tareas numeradas
 	public static void listarTareas() {
 		if (tareas.isEmpty()) {
 			System.out.println("No hay tareas registradas");
