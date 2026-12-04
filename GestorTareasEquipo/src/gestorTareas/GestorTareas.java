@@ -41,6 +41,11 @@ public class GestorTareas {
 	public static String ultimaTarea() {
 		return tareas.isEmpty() ? null : tareas.get(tareas.size() - 1);
 	}
+	
+	public static String primeraTarea() { 
+		return tareas.isEmpty() ? null : tareas.get(0); 
+	}
+	
 	public static void main(String[] args) {
 		System.out.println("Gestor de tareas - equipo A y B");
 		agregarTarea("Preparar la memoria");
