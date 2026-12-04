@@ -23,12 +23,23 @@ public class GestorTareas {
         return tareas.size();
     }
 
+	public static int contarTareasConTexto(String texto) {
+        int contador = 0;
+        for (String t : tareas) {
+            if (t.toLowerCase().contains(texto.toLowerCase())) {
+                contador++;
+            }
+        }
+        return contador;
+    }
+
 	public static void main(String[] args) {
         System.out.println("Gestor de tareas - equipo A y B");
         agregarTarea("Preparar la memoria");
         agregarTarea("Revisar el código");
         listarTareas();
         System.out.println("Total de tareas: " + calcularTotal());
+        System.out.println("Con memoria: " + contarTareasConTexto("memoria"));
     }
 
 
