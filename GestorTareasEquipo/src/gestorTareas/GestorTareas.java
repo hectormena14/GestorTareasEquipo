@@ -1,4 +1,5 @@
 package gestorTareas;
+//Gestor de tareas del equipo
 
 import java.util.ArrayList;
 
