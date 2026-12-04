@@ -27,6 +27,10 @@ public class GestorTareas {
         System.out.println("1. Añadir tarea");
         System.out.println("2. Listar tareas");
     }
+	
+	public static void informe() {
+        System.out.println("Informe: " + calcularTotal() + " tareas");
+    }
 
 	public static void main(String[] args) {
         System.out.println("Gestor de tareas - equipo A y B");
